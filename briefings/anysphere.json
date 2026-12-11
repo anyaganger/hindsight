@@ -1,0 +1,19 @@
+{
+  "id": "anysphere",
+  "name": "Cursor (Anysphere)",
+  "what_it_does": "AI-native code editor.",
+  "how_it_makes_money": "Individual and business subscriptions.",
+  "assets": [
+    "Edit-level telemetry from developers at work",
+    "Code models tuned for editing",
+    "Distribution among professional developers"
+  ],
+  "customers": "Software developers and engineering teams",
+  "home_field": "Computer Science",
+  "lenses": [
+    "Code review as cognitive load",
+    "Correctness as something you prove, not test"
+  ],
+  "_note": "Listed in the portfolio briefing (Dec 2026); detail fields written from public information.",
+  "sector": "AI & Infrastructure"
+}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>Hindsight</title>
+<meta name="claude:search" content="Hindsight is an interactive research map that links venture portfolio companies to scientific papers from distant fields. Viewers browse an animated map of every research topic, filter a list of proposed connections, and open each one to see its source papers, prior-art counts, preconditions and researchers. Dark interface with red accents, like a research dashboard or opportunity explorer.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#sky"><span class="mark"></span><span class="brand-name">Hindsight</span></a>
+  <nav class="tabs">
+    <a href="#sky" data-tab="sky">Sky</a>
+    <a href="#connections" data-tab="connections">Connections</a>
+    <a href="#about" data-tab="about">About</a>
+  </nav>
+  <a class="cta" href="#connections">Explore connections <span aria-hidden="true">&rarr;</span></a>
+</header>
+
+<main>
+  <!-- SKY ------------------------------------------------------------------>
+  <section id="view-sky" class="view">
+    <canvas id="sky-canvas"></canvas>
+    <div class="sky-fade"></div>
+    <div class="hud hud-title">
+      <h1>Every connection the future will call obvious.</h1>
+      <p>Hindsight explores all of science on behalf of each portfolio company, and surfaces the cross-disciplinary opportunities no one has made yet.</p>
+      <div class="stats" id="sky-stats"></div>
+    </div>
+    <div class="hud hint">Hover a company or a red source<br>Click to open the connection</div>
+    <div class="hud legend">
+      <div>Portfolio company <i class="l-co"></i></div>
+      <div>Connection <i class="l-arc"></i></div>
+      <div>Source paper <i class="l-src"></i></div>
+      <div>Research topic <i class="l-topic"></i></div>
+    </div>
+    <div class="ticker"><div class="ticker-track" id="ticker"></div></div>
+  </section>
+
+  <!-- CONNECTIONS ----------------------------------------------------------->
+  <section id="view-connections" class="view">
+    <div class="subnav" id="subnav">
+      <button data-sub="connections">Connections<sup id="n-connections"></sup></button>
+      <button data-sub="sources">Sources<sup id="n-sources"></sup></button>
+      <button data-sub="people">People<sup id="n-people"></sup></button>
+      <button data-sub="companies">Companies<sup id="n-companies"></sup></button>
+      <span class="note label" id="data-note"></span>
+    </div>
+    <div class="panes" id="sub-connections">
+      <aside class="pane rail" id="rail"><div id="rail-filters"></div><div id="scout-box"></div></aside>
+      <div class="pane list" id="list"></div>
+      <article class="pane detail" id="detail"></article>
+    </div>
+    <div class="wide" id="sub-sources"></div>
+    <div class="wide" id="sub-people"></div>
+    <div class="wide" id="sub-companies"></div>
+  </section>
+
+  <!-- ABOUT ---------------------------------------------------------------->
+  <section id="view-about" class="view">
+    <div class="about">
+      <div class="hero">
+        <div class="h-left">
+          <h1>Every portfolio company, searched against all of science.</h1>
+          <p>Hindsight takes each Thrive portfolio company and searches research in every field for findings that could remove a bottleneck, solve a core problem or start a new business line, including combinations of results from labs that have never worked together. Each connection comes with the papers behind it, a measure of how unexplored it is, a first experiment and the researchers to meet, so an investor can act on it.</p>
+        </div>
+        <div class="h-right" id="about-stats"></div>
+      </div>
+
+      <div class="a-sec">
+        <span class="label">01 &nbsp;The shift</span>
+        <div>
+          <h2>Generating ideas is now cheap. Connecting, checking and acting on them is the bottleneck.</h2>
+          <p>Labs have produced decades of results no one has had time to connect. AI can now recombine them across fields; what&rsquo;s scarce is knowing where to look, verifying what&rsquo;s found, and getting it to a team that can build it.</p>
+        </div>
+      </div>
+
+      <div class="a-sec">
+        <span class="label">02 &nbsp;Why no person could do this</span>
+        <div>
+          <h2>The search space is every company, times every lens, times every result ever published.</h2>
+          <p id="about-scale"></p>
+          <p>Every connection carries an obscurity receipt measured in the real literature: how many papers have already applied its sources to this problem. <b>Uncharted</b> means none, <b>Emerging</b> a handful, <b>Established</b> that the opportunity is adoption, not discovery.</p>
+        </div>
+      </div>
+
+      <div class="a-sec">
+        <span class="label">03 &nbsp;This prototype</span>
+        <div>
+          <h2>What&rsquo;s real here, and what comes next.</h2>
+          <div class="status">
+            <div class="tile"><span class="label">Real data</span><ul id="status-real"></ul></div>
+            <div class="tile"><span class="label">Written for the demo</span><ul>
+              <li id="status-briefings"></li>
+              <li>20 seed connections, written from the real papers as hypotheses</li>
+            </ul></div>
+            <div class="tile"><span class="label">Next</span><ul>
+              <li>Executed checks: a small experiment per connection</li>
+              <li>Cross-portfolio scouting</li>
+              <li>Patents, preprints, tech-transfer listings</li>
+            </ul></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot-note label">
+        <span>Independent prototype. Not an official Thrive Capital product.</span>
+        <span>Research metadata: OpenAlex (CC0)</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="tooltip" id="tooltip"></div>
+
+<script src="data/hindsight.js"></script>
+<script src="app.js"></script>
+<script src="sky.js"></script>
+<script src="explorer.js"></script>
+<script src="scout.js"></script>
+</body>
+</html>

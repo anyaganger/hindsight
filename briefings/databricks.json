@@ -1,0 +1,20 @@
+{
+  "id": "databricks",
+  "name": "Databricks",
+  "what_it_does": "Data and AI platform (the lakehouse) for enterprises.",
+  "how_it_makes_money": "Consumption-based cloud usage.",
+  "assets": [
+    "Enterprise data workloads at scale",
+    "Open table formats and Spark ecosystem",
+    "Clean-room infrastructure"
+  ],
+  "customers": "Enterprise data and AI teams",
+  "home_field": "Computer Science",
+  "lenses": [
+    "Data pipelines as a production line",
+    "Storage as chemistry",
+    "Private data, public statistics"
+  ],
+  "_note": "Listed in the portfolio briefing (Dec 2026); detail fields written from public information.",
+  "sector": "AI & Infrastructure"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "physical-intelligence",
+  "name": "Physical Intelligence",
+  "what_it_does": "General-purpose foundation models for robots (the \u03c00 line).",
+  "how_it_makes_money": "Early stage: models and partnerships with robot builders and operators.",
+  "assets": [
+    "Vision-language-action models",
+    "Cross-embodiment robot data",
+    "Dexterous manipulation results such as laundry folding"
+  ],
+  "customers": "Robot makers and operators",
+  "home_field": "Engineering",
+  "lenses": [
+    "Robot control as motor neuroscience",
+    "Rhythmic manipulation as locomotion",
+    "Touch as the missing modality"
+  ],
+  "_note": "Listed in the portfolio briefing (Dec 2026); detail fields written from public information.",
+  "sector": "AI & Infrastructure"
+}

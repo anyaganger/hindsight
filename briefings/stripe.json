@@ -1,0 +1,20 @@
+{
+  "id": "stripe",
+  "name": "Stripe",
+  "what_it_does": "Payments and financial infrastructure for internet businesses.",
+  "how_it_makes_money": "Fees on payment volume; billing, tax, treasury and other add-ons.",
+  "assets": [
+    "A real-time view of a large share of internet commerce",
+    "Fraud signals across millions of merchants",
+    "Global merchant network"
+  ],
+  "customers": "Internet businesses from startups to enterprises",
+  "home_field": "Economics, Econometrics and Finance",
+  "lenses": [
+    "Fraud as a self-exciting point process",
+    "Fraud rings as epidemics on a network",
+    "Payments flow as a live sensor on the economy"
+  ],
+  "_note": "Listed in the portfolio briefing (Dec 2026); detail fields written from public information.",
+  "sector": "Fintech"
+}

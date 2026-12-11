@@ -1,0 +1,13 @@
+# secrets and local environment
+.env
+.venv/
+__pycache__/
+.DS_Store
+
+# generated or cached data that contains publishers' abstract text;
+# rebuild locally with `python3 pipeline/fetch.py sources` then `build.py`
+web/data/hindsight.js
+data/cache/http/
+data/cache/works.json
+data/scouted/
+dist/

@@ -1,0 +1,20 @@
+{
+  "id": "isomorphic",
+  "name": "Isomorphic Labs",
+  "what_it_does": "AI-first drug discovery, building on the AlphaFold line of structure prediction.",
+  "how_it_makes_money": "Pharma partnerships and an internal drug pipeline.",
+  "assets": [
+    "Structure-prediction and design models",
+    "Pharma partnerships",
+    "Discovery programs with assay data"
+  ],
+  "customers": "Pharmaceutical partners; ultimately patients",
+  "home_field": "Pharmacology, Toxicology and Pharmaceutics",
+  "lenses": [
+    "Drug design as search with an expensive oracle",
+    "Structure determination as an inverse problem",
+    "Pocket similarity as a transport problem"
+  ],
+  "_note": "Listed in the portfolio briefing (Dec 2026); detail fields written from public information.",
+  "sector": "AI & Infrastructure"
+}

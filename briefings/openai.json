@@ -1,0 +1,20 @@
+{
+  "id": "openai",
+  "name": "OpenAI",
+  "what_it_does": "Builds frontier AI models and products (ChatGPT, the API).",
+  "how_it_makes_money": "Consumer and business subscriptions; usage-based API.",
+  "assets": [
+    "Frontier models",
+    "Large-scale training and inference compute",
+    "Hundreds of millions of users"
+  ],
+  "customers": "Consumers, developers, enterprises",
+  "home_field": "Computer Science",
+  "lenses": [
+    "Compute energy as thermodynamics",
+    "Data centers as heat engines",
+    "Inference as a manufacturing line"
+  ],
+  "_note": "Listed in the portfolio briefing (Dec 2026); detail fields written from public information.",
+  "sector": "AI & Infrastructure"
+}

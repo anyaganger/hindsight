@@ -1,0 +1,204 @@
+{
+  "_note": "Known papers the seed connections and the About page draw on. pipeline/fetch.py resolves each to its OpenAlex record (authors, institutions, field, citations, abstract).",
+  "connections": [
+    {
+      "key": "ogata1988",
+      "title": "Statistical Models for Earthquake Occurrences and Residual Analysis for Point Processes",
+      "year": 1988
+    },
+    {
+      "key": "hawkes1971",
+      "title": "Spectra of some self-exciting and mutually exciting point processes",
+      "year": 1971
+    },
+    {
+      "key": "cohen2003",
+      "title": "Efficient Immunization Strategies for Computer Networks and Populations",
+      "year": 2003
+    },
+    {
+      "key": "pastor2001",
+      "title": "Epidemic Spreading in Scale-Free Networks",
+      "year": 2001
+    },
+    {
+      "key": "chetty2020",
+      "title": "The Economic Impacts of COVID-19: Evidence from a New Public Database Built Using Private Sector Data",
+      "year": 2020
+    },
+    {
+      "key": "page1954",
+      "title": "Continuous Inspection Schemes",
+      "year": 1954
+    },
+    {
+      "key": "abowd2018",
+      "title": "The U.S. Census Bureau Adopts Differential Privacy",
+      "year": 2018,
+      "query": "Census Bureau Adopts Differential Privacy"
+    },
+    {
+      "key": "dwork2006",
+      "title": "Calibrating Noise to Sensitivity in Private Data Analysis",
+      "year": 2006
+    },
+    {
+      "key": "church2012",
+      "title": "Next-Generation Digital Information Storage in DNA",
+      "year": 2012
+    },
+    {
+      "key": "kennedy2000",
+      "title": "Predicting the output from a complex computer code when fast approximations are available",
+      "year": 2000
+    },
+    {
+      "key": "jones1998",
+      "title": "Efficient Global Optimization of Expensive Black-Box Functions",
+      "year": 1998
+    },
+    {
+      "key": "tarantola1984",
+      "title": "Inversion of seismic reflection data in the acoustic approximation",
+      "year": 1984
+    },
+    {
+      "key": "peyre2019",
+      "title": "Computational Optimal Transport",
+      "year": 2019
+    },
+    {
+      "key": "todorov2002",
+      "title": "Optimal feedback control as a theory of motor coordination",
+      "year": 2002
+    },
+    {
+      "key": "ijspeert2008",
+      "title": "Central pattern generators for locomotion control in animals and robots: A review",
+      "year": 2008
+    },
+    {
+      "key": "wang2018skin",
+      "title": "Skin electronics from scalable fabrication of an intrinsically stretchable transistor array",
+      "year": 2018
+    },
+    {
+      "key": "black2024pi0",
+      "title": "A Vision-Language-Action Flow Model for General Robot Control",
+      "year": 2024
+    },
+    {
+      "key": "siegmund2014",
+      "title": "Understanding understanding source code with functional magnetic resonance imaging",
+      "year": 2014
+    },
+    {
+      "key": "klein2009",
+      "title": "seL4: formal verification of an OS kernel",
+      "year": 2009
+    },
+    {
+      "key": "moura2021",
+      "title": "The Lean 4 Theorem Prover and Programming Language",
+      "year": 2021
+    },
+    {
+      "key": "landauer1961",
+      "title": "Irreversibility and Heat Generation in the Computing Process",
+      "year": 1961
+    },
+    {
+      "key": "bennett1973",
+      "title": "Logical Reversibility of Computation",
+      "year": 1973
+    },
+    {
+      "key": "raman2014",
+      "title": "Passive radiative cooling below ambient air temperature under direct sunlight",
+      "year": 2014
+    },
+    {
+      "key": "hsu2016",
+      "title": "Radiative human body cooling by nanoporous polyethylene textile",
+      "year": 2016
+    },
+    {
+      "key": "peng2018",
+      "title": "Nanoporous polyethylene microfibres for large-scale radiative cooling fabric",
+      "year": 2018
+    },
+    {
+      "key": "loper2015",
+      "title": "SMPL: a skinned multi-person linear model",
+      "year": 2015
+    },
+    {
+      "key": "bendsoe1988",
+      "title": "Generating optimal topologies in structural design using a homogenization method",
+      "year": 1988
+    },
+    {
+      "key": "ware2015",
+      "title": "Voxelated liquid crystal elastomers",
+      "year": 2015
+    },
+    {
+      "key": "roach2019",
+      "title": "Long Liquid Crystal Elastomer Fibers with Large Reversible Actuation Strains for Smart Textiles and Artificial Muscles",
+      "year": 2019
+    }
+  ],
+  "lineage": [
+    {
+      "key": "swanson1986",
+      "title": "Fish oil, Raynaud's syndrome, and undiscovered public knowledge",
+      "year": 1986,
+      "query": "Fish oil Raynaud syndrome undiscovered public knowledge"
+    },
+    {
+      "key": "gentner1983",
+      "title": "Structure-mapping: A theoretical framework for analogy",
+      "year": 1983
+    },
+    {
+      "key": "uzzi2013",
+      "title": "Atypical Combinations and Scientific Impact",
+      "year": 2013
+    },
+    {
+      "key": "tshitoyan2019",
+      "title": "Unsupervised word embeddings capture latent knowledge from materials science literature",
+      "year": 2019
+    },
+    {
+      "key": "hope2017",
+      "title": "Accelerating Innovation Through Analogy Mining",
+      "year": 2017
+    },
+    {
+      "key": "krenn2023",
+      "title": "Forecasting the future of artificial intelligence with machine learning-based link prediction in an exponentially growing knowledge network",
+      "year": 2023
+    },
+    {
+      "key": "sourati2023",
+      "title": "Accelerating science with human-aware artificial intelligence",
+      "year": 2023
+    },
+    {
+      "key": "romera2024",
+      "title": "Mathematical discoveries from program search with large language models",
+      "year": 2023
+    },
+    {
+      "key": "ke2015",
+      "title": "Defining and identifying Sleeping Beauties in science",
+      "year": 2015
+    },
+    {
+      "key": "mouret2015",
+      "title": "Illuminating search spaces by mapping elites",
+      "year": 2015
+    }
+  ]
+}

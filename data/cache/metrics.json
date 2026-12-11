@@ -1,0 +1,143 @@
+{
+ "stripe-aftershocks": {
+  "prior_art": {
+   "ogata1988": 1,
+   "hawkes1971": 7
+  },
+  "co_cited": 652,
+  "applied": 0
+ },
+ "stripe-acquaintance": {
+  "prior_art": {
+   "pastor2001": 5,
+   "cohen2003": 0
+  },
+  "co_cited": 428,
+  "applied": 0
+ },
+ "stripe-nowcast": {
+  "prior_art": {
+   "chetty2020": 7
+  },
+  "applied": 7
+ },
+ "stripe-databricks-privacy": {
+  "prior_art": {
+   "chetty2020": 29,
+   "abowd2018": 2,
+   "dwork2006": 70
+  },
+  "co_cited": 0,
+  "applied": 0
+ },
+ "databricks-cusum": {
+  "prior_art": {
+   "page1954": 523
+  },
+  "applied": 523
+ },
+ "databricks-dna": {
+  "prior_art": {
+   "church2012": 17
+  },
+  "applied": 17
+ },
+ "isomorphic-multifidelity": {
+  "prior_art": {
+   "kennedy2000": 3,
+   "jones1998": 39
+  },
+  "co_cited": 413,
+  "applied": 0
+ },
+ "isomorphic-seismic": {
+  "prior_art": {
+   "tarantola1984": 0
+  },
+  "applied": 0
+ },
+ "isomorphic-transport": {
+  "prior_art": {
+   "peyre2019": 0
+  },
+  "applied": 0
+ },
+ "pi-minimal-intervention": {
+  "prior_art": {
+   "todorov2002": 508
+  },
+  "applied": 508
+ },
+ "pi-cpg": {
+  "prior_art": {
+   "ijspeert2008": 38
+  },
+  "applied": 38
+ },
+ "pi-skin": {
+  "prior_art": {
+   "wang2018skin": 343,
+   "black2024pi0": 3404
+  },
+  "co_cited": 0,
+  "applied": 0
+ },
+ "pi-skims-returns": {
+  "prior_art": {
+   "black2024pi0": 16
+  },
+  "applied": 16
+ },
+ "cursor-comprehension": {
+  "prior_art": {
+   "siegmund2014": 8
+  },
+  "applied": 8
+ },
+ "cursor-proofs": {
+  "prior_art": {
+   "klein2009": 99,
+   "moura2021": 275
+  },
+  "co_cited": 76,
+  "applied": 23
+ },
+ "openai-reversible": {
+  "prior_art": {
+   "landauer1961": 121,
+   "bennett1973": 44
+  },
+  "co_cited": 2419,
+  "applied": 20
+ },
+ "openai-sky-cooling": {
+  "prior_art": {
+   "raman2014": 9
+  },
+  "applied": 9
+ },
+ "skims-cooling": {
+  "prior_art": {
+   "hsu2016": 119,
+   "peng2018": 67
+  },
+  "co_cited": 369,
+  "applied": 53
+ },
+ "skims-active-compression": {
+  "prior_art": {
+   "ware2015": 4,
+   "roach2019": 12
+  },
+  "co_cited": 84,
+  "applied": 1
+ },
+ "skims-body-topology": {
+  "prior_art": {
+   "loper2015": 338,
+   "bendsoe1988": 0
+  },
+  "co_cited": 1,
+  "applied": 0
+ }
+}
